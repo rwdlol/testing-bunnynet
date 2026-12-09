@@ -6,6 +6,9 @@ const authToken = import.meta.env.BUNNY_DATABASE_AUTH_TOKEN!;
 if (!url) {
   throw new Error("BUNNY_DATABASE_URL is not set (check your .env file).");
 }
+if (!authToken) {
+  throw new Error("BUNNY_DATABASE_AUTH_TOKEN is not set (check your .env file).");
+}
 
 export const client = createClient({ url, authToken });
 
