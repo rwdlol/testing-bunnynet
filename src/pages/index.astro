@@ -1,10 +1,4 @@
 ---
-import { getUsers, createUsersTable, insertTestUsers } from "../lib/db";
-
-await createUsersTable();
-await insertTestUsers();
-const users = await getUsers();
-console.log(users);
 ---
 
 <html lang="en">
@@ -14,13 +8,6 @@ console.log(users);
     <title>Astro</title>
   </head>
   <body>
-    <h1>Astro ({users.rows.length})</h1>
-    <ul>
-      {users.rows.map((user) => (
-        <li>
-          {user.id}: {user.name}
-        </li>
-      ))}
-    </ul>
+    <h1>Astro</h1>
   </body>
 </html>
